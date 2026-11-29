@@ -1,0 +1,12 @@
+{
+  "name": "kerbwise-checkout-qa",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:order": "playwright test -g \"complete order\""
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "serve": "^14.2.4"
+  }
+}
